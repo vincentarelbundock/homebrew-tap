@@ -5,8 +5,8 @@
 class Calepin < Formula
   desc "Preprocess Typst documents with executable code chunks"
   homepage "https://github.com/vincentarelbundock/calepin"
-  url "https://github.com/vincentarelbundock/calepin/archive/refs/tags/v0.0.66.tar.gz"
-  sha256 "568b0449d10a94f4515371d256c152707e399332a041fd5b038de6ef8a0f86f9"
+  url "https://github.com/vincentarelbundock/calepin/archive/refs/tags/v0.0.67.tar.gz"
+  sha256 "6066884f13fc89ee00b97cde087a79a0d9089db619e2b6f2d8d9b5a2ecc0af01"
   license "MIT"
 
   depends_on "rust" => :build
